@@ -12,7 +12,7 @@ Gosto de entender como as coisas funcionam e, quase sempre, de construir a minha
 
 <br/>
 
-🖨️ impressão 3D &nbsp;·&nbsp; 🎬 vídeo &nbsp;·&nbsp; 🤖 bots e automações &nbsp;·&nbsp; 🏠 meu próprio servidor &nbsp;·&nbsp; ✨ o que aparecer
+🖨️ impressão 3D &nbsp;·&nbsp; 🤖 bots e automações &nbsp;·&nbsp; 🏠 meu próprio servidor &nbsp;·&nbsp; ✨ o que aparecer
 
 </div>
 
@@ -33,6 +33,13 @@ Gosto de entender como as coisas funcionam e, quase sempre, de construir a minha
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lf-arede/lf-arede/output/snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/lf-arede/lf-arede/output/snake-light.svg" alt="An exile clearing the contribution map"/>
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cpython%2Cpostgres%2Cdocker%2Clinux&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cpython%2Cpostgres%2Cdocker%2Clinux&theme=light" height="32" alt="TypeScript, Node.js, Python, PostgreSQL, Docker, Linux"/>
 </picture>
 
 <!-- you found a Mirror of Kalandra. don't vendor it. -->
