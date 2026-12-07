@@ -14,19 +14,6 @@ Gosto de entender como as coisas funcionam e, quase sempre, de construir a minha
 
 ---
 
-### 🛠️ Na bancada
-
-Alguns projetos ficam privados enquanto amadurecem. Este é o retrato de agora:
-
-| | Projeto | O que é |
-|---|---|---|
-| 🧩 | **coisatron** | Geradores paramétricos pra impressão 3D: ajusto as medidas, vejo o modelo na hora e exporto STL, 3MF ou SVG em escala 1:1. |
-| 🖨️ | **coisatório** | Onde as peças que saem da impressora ganham nome, foto e um lugar pra morar. |
-| 🎬 | **dark-army** | Uma esteira de vídeos documentais: pesquisa com fonte, roteiro, narração, edição feita em código e um humano aprovando antes de publicar. |
-| 🔔 | **bargália** | Um bot que lê grupos de promoção no Telegram e só me chama quando aparece o que eu procuro. |
-| 💸 | **cfo** | Meu painel de finanças pessoais: quanto sobra de verdade, por onde o dinheiro vaza, metas mês a mês. |
-| 🏠 | **infra** | Um servidor só meu, descrito em código: sobe do zero com um script, faz backup sozinho e fica atrás do Tailscale. |
-
 ### 🧪 Como eu brinco
 
 - Começo pelo problema que me incomoda. Se resolve pra mim, já valeu.
